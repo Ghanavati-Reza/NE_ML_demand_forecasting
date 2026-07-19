@@ -1,0 +1,102 @@
+{
+  "ablation": {
+    "C0": {
+      "label": "Full CatBoost (baseline)",
+      "feats": 118,
+      "rmse_train": 4516,
+      "rmse_test": 8316,
+      "mape_test": 1.87,
+      "r2_test": 0.917
+    },
+    "C1": {
+      "label": "No COVID-19 features",
+      "feats": 110,
+      "rmse_train": 3737,
+      "rmse_test": 8177,
+      "mape_test": 1.9,
+      "r2_test": 0.92
+    },
+    "C2": {
+      "label": "No demand lags",
+      "feats": 114,
+      "rmse_train": 6547,
+      "rmse_test": 11310,
+      "mape_test": 2.85,
+      "r2_test": 0.847
+    },
+    "C3": {
+      "label": "Weather + calendar only",
+      "feats": 106,
+      "rmse_train": 4623,
+      "rmse_test": 10641,
+      "mape_test": 2.73,
+      "r2_test": 0.864
+    }
+  },
+  "covid_shap_by_period": [
+    {
+      "feature": "cases",
+      "train_rank": 78,
+      "train_shap": 101.08817,
+      "test_rank": 80,
+      "test_shap": 75.28861,
+      "delta_rank": -2
+    },
+    {
+      "feature": "deaths",
+      "train_rank": 38,
+      "train_shap": 449.07095,
+      "test_rank": 38,
+      "test_shap": 379.95732,
+      "delta_rank": 0
+    },
+    {
+      "feature": "covid_case_roll_7",
+      "train_rank": 64,
+      "train_shap": 137.06706,
+      "test_rank": 76,
+      "test_shap": 95.41905,
+      "delta_rank": -12
+    },
+    {
+      "feature": "covid_case_roll_14",
+      "train_rank": 67,
+      "train_shap": 131.11324,
+      "test_rank": 97,
+      "test_shap": 29.46972,
+      "delta_rank": -30
+    },
+    {
+      "feature": "covid_case_growth",
+      "train_rank": 50,
+      "train_shap": 303.91432,
+      "test_rank": 36,
+      "test_shap": 425.0172,
+      "delta_rank": 14
+    },
+    {
+      "feature": "covid_death_roll_7",
+      "train_rank": 73,
+      "train_shap": 117.1654,
+      "test_rank": 59,
+      "test_shap": 178.01446,
+      "delta_rank": 14
+    },
+    {
+      "feature": "covid_death_roll_14",
+      "train_rank": 55,
+      "train_shap": 261.90458,
+      "test_rank": 65,
+      "test_shap": 150.65213,
+      "delta_rank": -10
+    },
+    {
+      "feature": "covid_death_growth",
+      "train_rank": 48,
+      "train_shap": 325.41834,
+      "test_rank": 26,
+      "test_shap": 500.90263,
+      "delta_rank": 22
+    }
+  ]
+}

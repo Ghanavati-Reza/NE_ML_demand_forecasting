@@ -1,0 +1,66 @@
+{
+  "model": "CatBoost",
+  "RMSE_MWh": 8315.6,
+  "MAPE_pct": 1.872,
+  "R2": 0.9171,
+  "best_params": {
+    "iterations (final)": 3000,
+    "learning_rate": 0.03284,
+    "depth": 4,
+    "l2_leaf_reg": 2.9907,
+    "subsample": 0.8156,
+    "colsample_bylevel": 0.8258
+  },
+  "top10_features_by_shap": [
+    {
+      "rank": 1,
+      "feature": "demand_lag_1",
+      "mean_abs_shap": 8470.0533
+    },
+    {
+      "rank": 2,
+      "feature": "day_of_week",
+      "mean_abs_shap": 5870.4556
+    },
+    {
+      "rank": 3,
+      "feature": "Portland_Temperature_avg (\u00b0F)",
+      "mean_abs_shap": 2343.1825
+    },
+    {
+      "rank": 4,
+      "feature": "demand_lag_7",
+      "mean_abs_shap": 1948.1283
+    },
+    {
+      "rank": 5,
+      "feature": "Portland_Temperature_max (\u00b0F)",
+      "mean_abs_shap": 1545.1752
+    },
+    {
+      "rank": 6,
+      "feature": "month",
+      "mean_abs_shap": 1465.8509
+    },
+    {
+      "rank": 7,
+      "feature": "demand_lag_14",
+      "mean_abs_shap": 1453.6549
+    },
+    {
+      "rank": 8,
+      "feature": "Providence_Temperature_max (\u00b0F)",
+      "mean_abs_shap": 1319.0129
+    },
+    {
+      "rank": 9,
+      "feature": "day_of_year",
+      "mean_abs_shap": 1259.636
+    },
+    {
+      "rank": 10,
+      "feature": "Boston_Temperature_max (\u00b0F)",
+      "mean_abs_shap": 1116.7316
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "label": "X0  XGBoost \u2014 full (118)",
+    "feats": 118,
+    "rmse_train": 2121,
+    "rmse_test": 9507,
+    "mape_test": 2.21,
+    "r2_test": 0.892
+  },
+  {
+    "label": "X1  XGBoost \u2014 no COVID",
+    "feats": 110,
+    "rmse_train": 3670,
+    "rmse_test": 9435,
+    "mape_test": 2.2,
+    "r2_test": 0.893
+  },
+  {
+    "label": "X2  XGBoost \u2014 no lags",
+    "feats": 114,
+    "rmse_train": 5727,
+    "rmse_test": 11062,
+    "mape_test": 2.67,
+    "r2_test": 0.853
+  },
+  {
+    "label": "X3  XGBoost \u2014 weather+calendar only",
+    "feats": 106,
+    "rmse_train": 5703,
+    "rmse_test": 11339,
+    "mape_test": 2.79,
+    "r2_test": 0.846
+  },
+  {
+    "label": "H0  Hybrid XGBoost \u2014 full (150)",
+    "feats": 150,
+    "rmse_train": 5016,
+    "rmse_test": 9543,
+    "mape_test": 2.21,
+    "r2_test": 0.891
+  },
+  {
+    "label": "H1  Hybrid XGBoost \u2014 no COVID (142)",
+    "feats": 142,
+    "rmse_train": 4390,
+    "rmse_test": 9846,
+    "mape_test": 2.24,
+    "r2_test": 0.884
+  },
+  {
+    "label": "H2  Hybrid XGBoost \u2014 no lags (146)",
+    "feats": 146,
+    "rmse_train": 5183,
+    "rmse_test": 10927,
+    "mape_test": 2.47,
+    "r2_test": 0.857
+  },
+  {
+    "label": "H3  Hybrid XGBoost \u2014 weather+calendar+emb (138)",
+    "feats": 138,
+    "rmse_train": 5737,
+    "rmse_test": 10762,
+    "mape_test": 2.49,
+    "r2_test": 0.861
+  },
+  {
+    "label": "C0  Hybrid CatBoost \u2014 full (150)",
+    "feats": 150,
+    "rmse_train": 4545,
+    "rmse_test": 9026,
+    "mape_test": 2.05,
+    "r2_test": 0.902
+  },
+  {
+    "label": "C1  Hybrid CatBoost \u2014 no COVID (142)",
+    "feats": 142,
+    "rmse_train": 3426,
+    "rmse_test": 8898,
+    "mape_test": 2.02,
+    "r2_test": 0.905
+  },
+  {
+    "label": "C2  Hybrid CatBoost \u2014 no lags (146)",
+    "feats": 146,
+    "rmse_train": 6455,
+    "rmse_test": 9728,
+    "mape_test": 2.23,
+    "r2_test": 0.887
+  },
+  {
+    "label": "C3  Hybrid CatBoost \u2014 weather+calendar+emb (138)",
+    "feats": 138,
+    "rmse_train": 5760,
+    "rmse_test": 9957,
+    "mape_test": 2.3,
+    "r2_test": 0.881
+  }
+]
